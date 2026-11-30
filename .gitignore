@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+temp/
+tmp/
+
+# Large model artifacts (uncomment if models should not be uploaded)
+# models/*.pkl
+# models/*.joblib
+
+# Dataset files (uncomment if dataset files should not be uploaded)
+# dataset/*.csv
+# dataset/*.xlsx
+# Local prediction database
+models/prediction_history.db
+*.db
+*.sqlite
+*.sqlite3
